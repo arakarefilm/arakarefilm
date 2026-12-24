@@ -17,6 +17,8 @@ There is no camera here, no footage, no generated images. Every frame is geometr
 
 ### Films
 
-The first one is being drawn.
+[<img src="https://raw.githubusercontent.com/arakarefilm/same-room/main/cover.jpg" width="100%" alt="The same living room twice: as it was when the film began on the left, as it is ninety seconds later on the right.">](https://arakarefilm.github.io/same-room/)
+
+**[Same Room](https://github.com/arakarefilm/same-room)**, 2:37. Eighteen things change in one room while you watch, and I warn you first. [Watch it in your browser](https://arakarefilm.github.io/same-room/) or [on YouTube](https://youtu.be/sgjE18CXbbs).
 
 <sub>The shaft above never ends because it doesn't have to: every floor is the in-between of its neighbours. <a href="shaft.py">See how</a>. New films are announced at <a href="https://x.com/arakarefilm">@arakarefilm</a>.</sub>
